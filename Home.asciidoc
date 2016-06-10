@@ -2,5 +2,11 @@
 
 I had created this parser to support the http://www.npci.org.in/[NPCI] http://www.npci.org.in/imps.aspx[IMPS] on mobile clients. 
 
-On http://www.livemint.com/Money/zLalCZMi7ZAg6lKGkYxMjL/The-unified-payments-interface-will-be-available-for-transac.html[11th April 2016] NPCI launched the UPI (Unified Payment Interface).
+On http://www.livemint.com/Money/zLalCZMi7ZAg6lKGkYxMjL/The-unified-payments-interface-will-be-available-for-transac.html[11th April 2016] NPCI launched the http://www.npci.org.in/UPI_Documents.aspx[UPI (Unified Payment Interface)].
+
+UPI is a XML over HTTPS protocol.
+
+NPCI UPI implementation, translates the message payloads in ISO8583:87 0200 and 0210 messages and passes it to the NPCI FTS (Financial Transaction Switch) Backbone.
+
+ 
  
