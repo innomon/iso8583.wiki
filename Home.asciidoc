@@ -1,0 +1,6 @@
+= Minimalist ISO8583 Java Parser
+
+I had created this parser to support the http://www.npci.org.in/[NPCI] http://www.npci.org.in/imps.aspx[IMPS] on mobile clients. 
+
+On http://www.livemint.com/Money/zLalCZMi7ZAg6lKGkYxMjL/The-unified-payments-interface-will-be-available-for-transac.html[11th April 2016] NPCI launched the UPI (Unified Payment Interface).
+ 
